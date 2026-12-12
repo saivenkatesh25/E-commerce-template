@@ -1,15 +1,15 @@
-:root{
-    --primary: #ffd700;
-    --secondary: #d4af37;
-
-    --background: #121212;
-    --navbar: #1e1e1e;
-    --card: #2c2c2c;
+:root {
+    --primary: #262626;
+    --secondary: #b8a58d;
+    --background: #f5f3ef;
+    --navbar: #ffffff;
+    --card: #e8e4dd;
+    --text: #262626;
 }
 
-*{
+* {
     margin: 0;
-padding: 0;
+    padding: 0;
 }
 
 body {
